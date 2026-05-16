@@ -1,4 +1,4 @@
-# 
+# high-frequency opensea sniper bot | rarity-analysis + volume-analysis is the best opensea sniper bot, featuring rarity-analysis and volume-analysis. Fast, smart, and optimized for
 
 
 
